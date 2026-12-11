@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "azmorph",
+	"version": "${version}",
+	"name": "AZ Morph",
+	"description": "Customize your own player model and skin: sliders, cat ears, tail, wings, local skins and presets. Client-side.",
+	"authors": ["Azrael (glamrockf44-debug)"],
+	"contact": {"sources": "https://github.com/glamrockf44-debug/az-morph-mod"},
+	"license": "MIT",
+	"icon": "assets/azmorph/icon.png",
+	"environment": "client",
+	"entrypoints": {"client": ["azrael.azmorph.client.AzMorphClient"]},
+	"mixins": [{"config": "azmorph.client.mixins.json", "environment": "client"}],
+	"depends": {"fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*"}
+}

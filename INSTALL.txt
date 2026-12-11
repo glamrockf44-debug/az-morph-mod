@@ -1,0 +1,24 @@
+AZ Morph 1.0.0 - install
+========================
+
+You need: Minecraft Java Edition 26.4.
+
+1. Install the Fabric Loader for 26.4:
+   https://fabricmc.net/use/installer/
+   (choose Minecraft 26.4, loader 0.20.1 or newer)
+
+2. Download Fabric API for 26.4 (version 0.169.3+26.4 or newer) from
+   https://modrinth.com/mod/fabric-api
+   and put the jar in your .minecraft/mods folder.
+
+3. Put azmorph-1.0.0.jar in the same .minecraft/mods folder.
+
+4. Start the game with the "fabric-loader-26.4" profile, join a world,
+   and press M to open the Morph screen.
+
+Custom skins: put 64x64 .png skin files in .minecraft/config/azmorph/skins/
+(the folder is created the first time you start the game with the mod; the
+"Open skins folder" button in the Morph screen opens it), then use "Load skin...".
+
+Your look and presets are saved in .minecraft/config/azmorph.json.
+Only you see your changes (it is a client-side mod).
